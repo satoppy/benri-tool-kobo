@@ -1,0 +1,194 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    margin: 0;
+    color: #666;
+    background: #fff;
+    font: 1.6rem/1.6 "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    -webkit-text-size-adjust: 100%;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+h1, h2, h3, th {
+    font-weight: normal;
+}
+
+article {
+    padding-bottom: 60px;
+}
+
+a {
+    color: #126e96;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #07506f;
+}
+
+a:focus-visible {
+    outline: 2px solid #07506f;
+    outline-offset: 3px;
+}
+
+.site-header {
+    padding: 50px 20px;
+    color: #fff;
+    background-color: #8ec8d1;
+    text-align: center;
+}
+
+.site-header h1 {
+    font-size: 1.9rem;
+    line-height: 1.5;
+    letter-spacing: 3px;
+}
+
+.intro,
+.biography,
+.works,
+.github {
+    max-width: 802px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.intro {
+    margin-top: 25px;
+}
+
+.time {
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+.time time {
+    padding-left: 20px;
+    color: #999;
+    font-size: 1.4rem;
+    background: url("../images/clock.png") left center / 14px 14px no-repeat;
+    background-image: image-set(url("../images/clock.png") 1x, url("../images/clock@2x.png") 2x);
+}
+
+.intro p {
+    margin-bottom: 15px;
+}
+
+.intro .image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    border: 1px solid #e8e8e8;
+    background-color: #fcfcfc;
+    box-shadow: 5px 5px 8px #ddd;
+}
+
+section h2 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 1.9rem;
+    line-height: 1;
+}
+
+section h2::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #bae6ed;
+}
+
+.biography {
+    margin-top: 45px;
+}
+
+.biography table {
+    width: 100%;
+    margin-top: 35px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 1.4rem;
+}
+
+.biography th,
+.biography td {
+    border: 1px solid #e8e8e8;
+}
+
+.biography th {
+    width: 18%;
+    padding: 0 2px;
+    background-color: #fcfcfc;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.biography td {
+    padding: 10px;
+    line-height: 1.8;
+}
+
+.works,
+.github {
+    margin-top: 40px;
+}
+
+.work-item {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.work-icon {
+    justify-self: center;
+}
+
+.work-item h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.6rem;
+}
+
+.work-type {
+    padding: 2px 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    background-color: #fcfcfc;
+    font-size: 1.2rem;
+}
+
+.work-item p {
+    font-size: 1.4rem;
+    margin: 5px 0;
+}
+
+.github p {
+    margin-top: 10px;
+}
+
+footer {
+    padding: 30px 0;
+    color: #fff;
+    background-color: #686868;
+    text-align: center;
+}
+
+footer small {
+    font-size: 1.4rem;
+}
