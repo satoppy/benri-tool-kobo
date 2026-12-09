@@ -8,7 +8,7 @@ A Japanese-language personal website about my work in IT and the web tools I bui
 
 文章カード (Text Card) lets you put a message on a background of your choice, then copy the image or save it as a PNG.
 
-[Try Text Card](https://card.satoppy.com/)
+[Try Text Card](https://bunshocard.satoppy.com/)
 
 ## Run locally
 
