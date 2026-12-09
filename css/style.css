@@ -57,8 +57,7 @@ a:focus-visible {
 
 .intro,
 .biography,
-.works,
-.github {
+.works {
     max-width: 802px;
     margin: 0 auto;
     padding: 0 10px;
@@ -141,8 +140,7 @@ section h2::before {
     line-height: 1.8;
 }
 
-.works,
-.github {
+.works {
     margin-top: 40px;
 }
 
@@ -176,10 +174,6 @@ section h2::before {
 .work-item p {
     font-size: 1.4rem;
     margin: 5px 0;
-}
-
-.github p {
-    margin-top: 10px;
 }
 
 footer {
